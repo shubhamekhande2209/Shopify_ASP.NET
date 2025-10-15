@@ -1,0 +1,15 @@
+G:\Projects\ASPDOTNETCORE(APIs)\OnlineStore\OnlineStore.Repository\bin\Debug\net8.0\OnlineStore.Repository.deps.json
+G:\Projects\ASPDOTNETCORE(APIs)\OnlineStore\OnlineStore.Repository\bin\Debug\net8.0\OnlineStore.Repository.dll
+G:\Projects\ASPDOTNETCORE(APIs)\OnlineStore\OnlineStore.Repository\bin\Debug\net8.0\OnlineStore.Repository.pdb
+G:\Projects\ASPDOTNETCORE(APIs)\OnlineStore\OnlineStore.Repository\bin\Debug\net8.0\OnlineStore.Core.dll
+G:\Projects\ASPDOTNETCORE(APIs)\OnlineStore\OnlineStore.Repository\bin\Debug\net8.0\OnlineStore.Core.pdb
+G:\Projects\ASPDOTNETCORE(APIs)\OnlineStore\OnlineStore.Repository\obj\Debug\net8.0\OnlineStore.Repository.csproj.AssemblyReference.cache
+G:\Projects\ASPDOTNETCORE(APIs)\OnlineStore\OnlineStore.Repository\obj\Debug\net8.0\OnlineStore.Repository.GeneratedMSBuildEditorConfig.editorconfig
+G:\Projects\ASPDOTNETCORE(APIs)\OnlineStore\OnlineStore.Repository\obj\Debug\net8.0\OnlineStore.Repository.AssemblyInfoInputs.cache
+G:\Projects\ASPDOTNETCORE(APIs)\OnlineStore\OnlineStore.Repository\obj\Debug\net8.0\OnlineStore.Repository.AssemblyInfo.cs
+G:\Projects\ASPDOTNETCORE(APIs)\OnlineStore\OnlineStore.Repository\obj\Debug\net8.0\OnlineStore.Repository.csproj.CoreCompileInputs.cache
+G:\Projects\ASPDOTNETCORE(APIs)\OnlineStore\OnlineStore.Repository\obj\Debug\net8.0\OnlineSt.93502ABE.Up2Date
+G:\Projects\ASPDOTNETCORE(APIs)\OnlineStore\OnlineStore.Repository\obj\Debug\net8.0\OnlineStore.Repository.dll
+G:\Projects\ASPDOTNETCORE(APIs)\OnlineStore\OnlineStore.Repository\obj\Debug\net8.0\refint\OnlineStore.Repository.dll
+G:\Projects\ASPDOTNETCORE(APIs)\OnlineStore\OnlineStore.Repository\obj\Debug\net8.0\OnlineStore.Repository.pdb
+G:\Projects\ASPDOTNETCORE(APIs)\OnlineStore\OnlineStore.Repository\obj\Debug\net8.0\ref\OnlineStore.Repository.dll

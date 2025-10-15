@@ -1,0 +1,17 @@
+G:\Projects\ASPDOTNETCORE(APIs)\OnlineStore\OnlineStore.Service\bin\Debug\net8.0\OnlineStore.Service.deps.json
+G:\Projects\ASPDOTNETCORE(APIs)\OnlineStore\OnlineStore.Service\bin\Debug\net8.0\OnlineStore.Service.dll
+G:\Projects\ASPDOTNETCORE(APIs)\OnlineStore\OnlineStore.Service\bin\Debug\net8.0\OnlineStore.Service.pdb
+G:\Projects\ASPDOTNETCORE(APIs)\OnlineStore\OnlineStore.Service\bin\Debug\net8.0\OnlineStore.Core.dll
+G:\Projects\ASPDOTNETCORE(APIs)\OnlineStore\OnlineStore.Service\bin\Debug\net8.0\OnlineStore.Repository.dll
+G:\Projects\ASPDOTNETCORE(APIs)\OnlineStore\OnlineStore.Service\bin\Debug\net8.0\OnlineStore.Repository.pdb
+G:\Projects\ASPDOTNETCORE(APIs)\OnlineStore\OnlineStore.Service\bin\Debug\net8.0\OnlineStore.Core.pdb
+G:\Projects\ASPDOTNETCORE(APIs)\OnlineStore\OnlineStore.Service\obj\Debug\net8.0\OnlineStore.Service.csproj.AssemblyReference.cache
+G:\Projects\ASPDOTNETCORE(APIs)\OnlineStore\OnlineStore.Service\obj\Debug\net8.0\OnlineStore.Service.GeneratedMSBuildEditorConfig.editorconfig
+G:\Projects\ASPDOTNETCORE(APIs)\OnlineStore\OnlineStore.Service\obj\Debug\net8.0\OnlineStore.Service.AssemblyInfoInputs.cache
+G:\Projects\ASPDOTNETCORE(APIs)\OnlineStore\OnlineStore.Service\obj\Debug\net8.0\OnlineStore.Service.AssemblyInfo.cs
+G:\Projects\ASPDOTNETCORE(APIs)\OnlineStore\OnlineStore.Service\obj\Debug\net8.0\OnlineStore.Service.csproj.CoreCompileInputs.cache
+G:\Projects\ASPDOTNETCORE(APIs)\OnlineStore\OnlineStore.Service\obj\Debug\net8.0\OnlineSt.6B963662.Up2Date
+G:\Projects\ASPDOTNETCORE(APIs)\OnlineStore\OnlineStore.Service\obj\Debug\net8.0\OnlineStore.Service.dll
+G:\Projects\ASPDOTNETCORE(APIs)\OnlineStore\OnlineStore.Service\obj\Debug\net8.0\refint\OnlineStore.Service.dll
+G:\Projects\ASPDOTNETCORE(APIs)\OnlineStore\OnlineStore.Service\obj\Debug\net8.0\OnlineStore.Service.pdb
+G:\Projects\ASPDOTNETCORE(APIs)\OnlineStore\OnlineStore.Service\obj\Debug\net8.0\ref\OnlineStore.Service.dll
